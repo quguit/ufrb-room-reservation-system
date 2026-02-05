@@ -1,4 +1,3 @@
----
 
 # 🚀 UFRB Room Reservation System
 
@@ -9,8 +8,6 @@
 Na **UFRB**, o processo de reserva de salas e laboratórios ainda enfrenta desafios burocráticos, muitas vezes exigindo deslocamento físico e processos manuais que atrasam o acesso de alunos a espaços de estudo e prática.
 
 Este sistema foi idealizado para **descentralizar e agilizar** esse processo, permitindo que a reserva, a autorização (por parte dos professores/técnicos) e o controle de uso ocorram de forma 100% digital e rastreável.
-
----
 
 ### 🛠️ Stack Tecnológica
 
